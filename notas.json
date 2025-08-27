@@ -1,0 +1,23 @@
+[
+  {
+    "id": 2,
+    "tipo": "URGENTE",
+    "descripcion": "Lavar la ropa",
+    "estado": "pendiente",
+    "fecha_creacion": "2025-08-25T12:30:00Z"
+  },
+  {
+    "id": 3,
+    "tipo": "URGENTE",
+    "descripcion": "Hacer la tarea de Tecnologias Emergentes",
+    "estado": "pendiente",
+    "fecha_creacion": "2025-08-27T01:56:26.806Z"
+  },
+  {
+    "id": 4,
+    "tipo": "URGENTE",
+    "descripcion": "Lavar las zapatillas",
+    "estado": "pendiente",
+    "fecha_creacion": "2025-08-27T02:04:14.794Z"
+  }
+]
